@@ -85,6 +85,60 @@ Trabalho com logística desde 2023 e, por conta própria, mantenho um site, uma 
 
 </details>
 
+<details>
+<summary><b>📅 Planejador de renda anual CLT</b>: salário, férias, 13º e FGTS mês a mês</summary>
+
+- Reaproveita o cálculo do salário líquido, sem repetir fórmula.
+- **Stack:** JavaScript puro, com testes em Node.js
+- [Código](https://github.com/Victor2672/planejador-anual-clt) · [Versão online](https://victorsa.com.br/projetos/planejador-anual-clt/)
+
+</details>
+
+<details>
+<summary><b>💳 Juros do parcelado</b>: descobre a taxa real de uma compra parcelada</summary>
+
+- A taxa é encontrada por bisseção e comparada com o CDI do Banco Central.
+- **Stack:** JavaScript puro, com testes em Node.js
+- [Código](https://github.com/Victor2672/juros-do-parcelado) · [Versão online](https://victorsa.com.br/projetos/juros-do-parcelado/)
+
+</details>
+
+<details>
+<summary><b>🏷️ O desconto é real?</b>: confere se a promoção vale mesmo</summary>
+
+- Sem um preço de referência, avisa que não dá para confirmar.
+- **Stack:** JavaScript puro, com testes em Node.js
+- [Código](https://github.com/Victor2672/desconto-real) · [Versão online](https://victorsa.com.br/projetos/desconto-black-friday/)
+
+</details>
+
+<details>
+<summary><b>🗓️ Dias úteis e feriados</b>: calcula feriados nacionais e prazos</summary>
+
+- Os feriados são calculados a partir da Páscoa e conferidos com a BrasilAPI nos testes.
+- **Stack:** JavaScript puro, com testes em Node.js
+- [Código](https://github.com/Victor2672/dias-uteis-br) · [Versão online](https://victorsa.com.br/projetos/dias-uteis-e-feriados/)
+
+</details>
+
+<details>
+<summary><b>🔎 Consulta de CEP e CNPJ</b>: busca em APIs públicas, com validação antes do envio</summary>
+
+- Aceita o CNPJ novo, com letras, e tem um serviço reserva para o CEP.
+- **Stack:** JavaScript puro, com testes em Node.js
+- [Código](https://github.com/Victor2672/consulta-cep-cnpj) · [CEP online](https://victorsa.com.br/projetos/consulta-de-cep/) · [CNPJ online](https://victorsa.com.br/projetos/consulta-de-cnpj/)
+
+</details>
+
+<details>
+<summary><b>📝 Gerador de currículo</b>: prévia ao vivo e PDF pelo navegador</summary>
+
+- O PDF usa só o CSS de impressão, e nada do que é digitado sai da página.
+- **Stack:** JavaScript puro, sem bibliotecas
+- [Código](https://github.com/Victor2672/gerador-de-curriculo) · [Versão online](https://victorsa.com.br/projetos/gerador-de-curriculo/)
+
+</details>
+
 ## Tecnologias
 
 ![Python, FastAPI, JavaScript, HTML, CSS, PostgreSQL, Git, Docker, Linux e Nginx](https://skillicons.dev/icons?i=python,fastapi,js,html,css,postgres,git,docker,linux,nginx)
