@@ -47,6 +47,25 @@ Trabalho com logística desde 2023 e, por conta própria, mantenho um site, uma 
 </details>
 
 <details>
+<summary><b>🖥️ Meu homelab</b>: como mantenho meu servidor Linux no ar</summary>
+
+- Docker, rede privada, firewall e backup com teste de restauração.
+- Conta os problemas que tive e como resolvi.
+- **Stack:** Linux, Docker, PostgreSQL e Bash
+- [Documentação e exemplos](https://github.com/Victor2672/meu-homelab)
+
+</details>
+
+<details>
+<summary><b>⏱️ Monitor de rotinas</b>: avisa quando uma tarefa agendada falha, trava ou atrasa</summary>
+
+- Entra na frente do comando no cron, sem mudar o que ele já faz.
+- **Stack:** Python puro, com testes
+- [Código](https://github.com/Victor2672/monitor-de-rotinas)
+
+</details>
+
+<details>
 <summary><b>📦 Coletor de pacotes</b>: leitura de código de barras direto para o Google Sheets</summary>
 
 - Sem internet, as leituras ficam em uma fila no aparelho e são enviadas quando a rede volta.
