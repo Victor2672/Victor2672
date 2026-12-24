@@ -55,6 +55,36 @@ Trabalho com logística desde 2023 e, por conta própria, mantenho um site, uma 
 
 </details>
 
+### Ferramentas do meu site
+
+<details>
+<summary><b>🛡️ Isso é golpe?</b>: aponta os sinais de golpe em uma mensagem</summary>
+
+- A mensagem é analisada no navegador e não é enviada a ninguém.
+- Os testes incluem mensagens legítimas, para evitar alarme falso.
+- **Stack:** JavaScript puro, com testes em Node.js
+- [Código](https://github.com/Victor2672/isso-e-golpe) · [Versão online](https://victorsa.com.br/projetos/isso-e-golpe/)
+
+</details>
+
+<details>
+<summary><b>💰 Salário líquido CLT</b>: INSS e IRRF de 2026, com a redução da Lei 15.270</summary>
+
+- As tabelas oficiais ficam em um só arquivo, separado do cálculo e da tela.
+- **Stack:** JavaScript puro, com testes em Node.js
+- [Código](https://github.com/Victor2672/salario-liquido-clt) · [Versão online](https://victorsa.com.br/projetos/salario-clt/)
+
+</details>
+
+<details>
+<summary><b>🌎 Compras internacionais</b>: converte para reais com imposto e IOF</summary>
+
+- A cotação vem de uma API pública e, se ela falhar, a pessoa digita o valor.
+- **Stack:** JavaScript puro, com testes em Node.js
+- [Código](https://github.com/Victor2672/compras-internacionais) · [Versão online](https://victorsa.com.br/projetos/compras-internacionais/)
+
+</details>
+
 ## Tecnologias
 
 ![Python, FastAPI, JavaScript, HTML, CSS, PostgreSQL, Git, Docker, Linux e Nginx](https://skillicons.dev/icons?i=python,fastapi,js,html,css,postgres,git,docker,linux,nginx)
