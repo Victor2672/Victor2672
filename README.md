@@ -47,6 +47,16 @@ Trabalho com logística desde 2023 e, por conta própria, mantenho um site, uma 
 </details>
 
 <details>
+<summary><b>🎫 Central de Chamados</b>: sistema de suporte full stack, com três perfis</summary>
+
+- A pessoa abre o chamado, o técnico atende e o gestor acompanha os prazos em um painel
+- Permissões conferidas na API e testes automáticos a cada mudança
+- **Stack:** React, TypeScript, FastAPI, PostgreSQL e Docker
+- [Código e como rodar](https://github.com/Victor2672/central-de-chamados)
+
+</details>
+
+<details>
 <summary><b>🖥️ Meu homelab</b>: como mantenho meu servidor Linux no ar</summary>
 
 - Docker, rede privada, firewall e backup com teste de restauração.
